@@ -64,7 +64,7 @@ diff (or, when QA came back clean, QA's findings file). Everything that changes 
 | `loop-transcriber` | haiku | Applies a fully specified brief; reports BLOCKED instead of improvising | Yes |
 | `loop-qa` | sonnet | Adversarial review of one task | No Edit tool; writes only its findings file |
 | `loop-judge` | opus | Per-task direct-verify + confirms/refutes each QA finding; short verdict file | No Edit tool; writes only its verdict file |
-| `loop-reviewer` | opus | Whole-branch Finish review, plan included | No Edit tool; writes only its findings file |
+| `loop-reviewer` | fable | Whole-branch Finish review, plan included | No Edit tool; writes only its findings file |
 
 ## Usage
 
@@ -103,6 +103,8 @@ Don't rename the agent files or their `name:` frontmatter. The skill dispatches 
 
 `loop-planner` is pinned to `model: fable`. On an account without Fable, change that line to
 `model: opus`.
+
+`loop-reviewer` (the Finish review) is pinned to `model: fable`; the per-task `loop-judge` stays on `opus`. On an account without Fable, change the reviewer's line to `model: opus`.
 
 ## Setup: the verification contract
 

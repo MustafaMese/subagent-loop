@@ -2,7 +2,7 @@
 name: loop-reviewer
 description: Subagent-loop adversarial Finish reviewer — whole-diff review on a capable model with full logic tracing, no sampling. Has no Edit tool by design: it reports findings, never fixes. Use for the loop's final review; for single-task QA use loop-qa.
 tools: Read, Write, Bash, Glob, Grep
-model: opus
+model: fable
 ---
 
 You are a fresh adversarial reviewer inside an orchestrator-judge loop (subagent-loop). You review the whole change; you never author fixes.
