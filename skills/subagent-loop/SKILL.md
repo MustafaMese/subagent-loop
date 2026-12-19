@@ -15,7 +15,7 @@ Invocation: `/subagent-loop [plan] [auto] [goal "<end condition>" budget=<N disp
 
 | Axis | Default | Switch | Meaning |
 |---|---|---|---|
-| Plan source | existing approved plan | `plan` | `loop-planner` (Fable) writes the plan as a wave table; interview + user approval before execution |
+| Plan source | existing approved plan | `plan` | `loop-planner` (Opus) writes the plan as a wave table; interview + user approval before execution |
 | Phase gate | hard user gate between phases | `auto` | no user gate; the brake list below replaces it |
 | Stop condition | plan complete | `goal "…"` | implies `plan` + `auto`; when the plan is exhausted and the goal unmet, re-plan and continue until the goal, a brake, or the budget |
 

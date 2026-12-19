@@ -59,12 +59,12 @@ diff (or, when QA came back clean, QA's findings file). Everything that changes 
 | Agent | Default model | Job | Edits the project? |
 | --- | --- | --- | --- |
 | `loop-gatherer` | haiku | Before the planner: answers concrete code questions with file:line + verbatim quotes, in parallel batches | No — only its facts file |
-| `loop-planner` | fable, xhigh effort | Writes or re-plans the wave table | No — only the plan file |
+| `loop-planner` | opus, high effort | Writes or re-plans the wave table | No — only the plan file |
 | `loop-dev` | sonnet | Implements one task that needs judgment | Yes |
 | `loop-transcriber` | haiku | Applies a fully specified brief; reports BLOCKED instead of improvising | Yes |
 | `loop-qa` | sonnet | Adversarial review of one task | No Edit tool; writes only its findings file |
 | `loop-judge` | opus | Per-task direct-verify + confirms/refutes each QA finding; short verdict file | No Edit tool; writes only its verdict file |
-| `loop-reviewer` | fable | Whole-branch Finish review, plan included | No Edit tool; writes only its findings file |
+| `loop-reviewer` | opus | Whole-branch Finish review, plan included | No Edit tool; writes only its findings file |
 
 ## Usage
 
@@ -101,10 +101,10 @@ Project-level (one repo): the same three commands with `<repo>/.claude/` instead
 
 Don't rename the agent files or their `name:` frontmatter. The skill dispatches them by exact name.
 
-`loop-planner` is pinned to `model: fable`. On an account without Fable, change that line to
-`model: opus`.
+`loop-planner` runs on `model: opus`; for a tier-L plan or a re-plan after a brake, the orchestrator passes
+`model: fable` at dispatch (see `references/plan-time.md`).
 
-`loop-reviewer` (the Finish review) is pinned to `model: fable`; the per-task `loop-judge` stays on `opus`. On an account without Fable, change the reviewer's line to `model: opus`.
+`loop-reviewer` (the Finish review) and the per-task `loop-judge` both run on `model: opus`.
 
 ## Setup: the verification contract
 
