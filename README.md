@@ -58,7 +58,7 @@ diff (or, when QA came back clean, QA's findings file). Everything that changes 
 
 | Agent | Default model | Job | Edits the project? |
 | --- | --- | --- | --- |
-| `loop-gatherer` | haiku | Before the planner: answers concrete code questions with file:line + verbatim quotes, in parallel batches | No — only its facts file |
+| `loop-gatherer` | haiku | Before the planner (and once mid-plan if it asks): answers concrete code questions with file:line + verbatim quotes, in parallel batches | No — only its facts file |
 | `loop-planner` | opus, high effort | Writes or re-plans the wave table | No — only the plan file |
 | `loop-dev` | sonnet | Implements one task that needs judgment | Yes |
 | `loop-transcriber` | haiku | Applies a fully specified brief; reports BLOCKED instead of improvising | Yes |
