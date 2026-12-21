@@ -58,13 +58,13 @@ diff (or, when QA came back clean, QA's findings file). Everything that changes 
 
 | Agent | Default model | Job | Edits the project? |
 | --- | --- | --- | --- |
-| `loop-gatherer` | haiku | Before the planner (and once mid-plan if it asks): answers concrete code questions with file:line + verbatim quotes, in parallel batches | No — only its facts file |
+| `loop-gatherer` | haiku, medium effort | Before the planner (and once mid-plan if it asks): answers concrete code questions with file:line + verbatim quotes, in parallel batches | No — only its facts file |
 | `loop-planner` | opus, high effort | Writes or re-plans the wave table | No — only the plan file |
-| `loop-dev` | sonnet | Implements one task that needs judgment | Yes |
-| `loop-transcriber` | haiku | Applies a fully specified brief; reports BLOCKED instead of improvising | Yes |
-| `loop-qa` | sonnet | Adversarial review of one task | No Edit tool; writes only its findings file |
-| `loop-judge` | opus | Per-task direct-verify + confirms/refutes each QA finding; short verdict file | No Edit tool; writes only its verdict file |
-| `loop-reviewer` | opus | Whole-branch Finish review, plan included | No Edit tool; writes only its findings file |
+| `loop-dev` | sonnet, medium effort | Implements one task that needs judgment | Yes |
+| `loop-transcriber` | haiku, medium effort | Applies a fully specified brief; reports BLOCKED instead of improvising | Yes |
+| `loop-qa` | sonnet, high effort | Adversarial review of one task | No Edit tool; writes only its findings file |
+| `loop-judge` | opus, medium effort | Per-task direct-verify + confirms/refutes each QA finding; short verdict file | No Edit tool; writes only its verdict file |
+| `loop-reviewer` | opus, high effort | Whole-branch Finish review, plan included | No Edit tool; writes only its findings file |
 
 ## Usage
 

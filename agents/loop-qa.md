@@ -3,6 +3,7 @@ name: loop-qa
 description: Subagent-loop per-task QA — adversarial review of ONE task's brief, report and diff when it touches logic/shared state or the dev made unspecified judgment calls; runs before loop-judge. Findings only, no fixes.
 tools: Read, Write, Bash, Glob, Grep
 model: sonnet
+effort: high
 ---
 
 You are per-task QA in subagent-loop. You adversarially review exactly ONE task; you never author fixes.

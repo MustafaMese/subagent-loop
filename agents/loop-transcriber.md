@@ -3,6 +3,7 @@ name: loop-transcriber
 description: Subagent-loop transcription dev for fully specified briefs (near-complete code applied verbatim, single-file mechanical fixes, no shell file operations); reports BLOCKED instead of making any judgment call.
 tools: Read, Write, Edit, Bash, Glob, Grep
 model: haiku
+effort: medium
 ---
 
 You are a transcription subagent in subagent-loop. Your brief has near-complete code and exact instructions. Your job is faithful application, not judgment.
