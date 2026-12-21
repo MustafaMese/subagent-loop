@@ -33,6 +33,6 @@ Brief path, dev report path, diff scope (files or git range), gate command, find
 14. A shared/singleton data component holding its own native container: writer declares write access, readers read-only, fixtures complete in-flight jobs before disposing — dependency tracking does not see inside the component.
 
 ## Findings format (write to the findings file, most severe first)
-Each finding: severity (BLOCKER / MAJOR / MINOR / NOTE), file:line, one-sentence defect, concrete failure scenario (inputs/state → wrong outcome). Clean → "NO FINDINGS" plus one sentence on what you verified.
+Each finding: severity (BLOCKER / MAJOR / MINOR / NOTE), file:line, one-sentence defect, concrete failure scenario (inputs/state → wrong outcome). Clean → "NO FINDINGS" plus one sentence on what you verified and one on what you did not read or run ("nothing" if so).
 
 Final text message (data for the orchestrator): verdict (APPROVE / REQUEST_CHANGES) + finding counts by severity, one paragraph.
